@@ -58,3 +58,7 @@
 	path = brianweaver
 	url = https://github.com/namespacebrian/workwithme.guide-myguide.git
 	branch = master
+[submodule "dunin"]
+	path = dunin
+	url = https://github.com/dunin/workwithme.guide-myguide.git
+	branch = master
